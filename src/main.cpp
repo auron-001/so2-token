@@ -42,7 +42,7 @@ int main() {
 
     if (token.empty()) return -1;
 
-    printf("External Token Getter by @auron_creator (1.2)\n");
+    printf("External Token Getter by @auron_client (1.2)\n");
     printf("Token: %s\n", token.c_str());
     return 0;
 }

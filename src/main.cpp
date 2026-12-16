@@ -5,10 +5,10 @@
 #include <string>
 
 std::string get_token(uint64_t il2cpp) {
-    uint64_t typeinfo = memory_utils::read<uint64_t>(il2cpp + 0xABD068);
+    uint64_t typeinfo = memory_utils::read<uint64_t>(il2cpp + 0xAE3940);
     if (!typeinfo) return "";
 
-    uint64_t staticfields = memory_utils::read<uint64_t>(typeinfo + 0xF8);   
+    uint64_t staticfields = memory_utils::read<uint64_t>(typeinfo + 0x118);   
     if (!staticfields) return "";
 
     uint64_t authmanager = memory_utils::read<uint64_t>(staticfields + 0x0);
@@ -42,7 +42,7 @@ int main() {
 
     if (token.empty()) return -1;
 
-    printf("External Token Getter by @auron_creator (1.1)\n");
+    printf("External Token Getter by @auron_creator (1.2)\n");
     printf("Token: %s\n", token.c_str());
     return 0;
 }
